@@ -3,7 +3,7 @@ name: sell
 description: 记录卖出交易+复盘。触发词：/sell 600031 19.50、卖出XX。匹配对应买入记录，计算盈亏，写入交易记录，追加复盘内容。
 version: 1.0.0
 model: opus
-allowed-tools: Bash(python3 /opt/homebrew/lib/node_modules/stock-analyzer-skill/scripts/quote.py *) Read(./Desktop/Claude code/投资策略/*) Write(./Desktop/Claude code/投资策略/交易记录.md) Write(./Desktop/Claude code/投资策略/投资规则清单.md)
+allowed-tools: Bash(python3 __SCRIPTS_PATH__/quote.py *) Read(./Desktop/Claude code/投资策略/*) Write(./Desktop/Claude code/投资策略/交易记录.md) Write(./Desktop/Claude code/投资策略/投资规则清单.md)
 ---
 
 # Sell — 卖出记录 & 复盘

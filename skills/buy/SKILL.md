@@ -3,7 +3,7 @@ name: buy
 description: 记录买入交易。触发词：/buy 600031 18.50 1000、买入XX。记录股票代码、买入价、股数到交易记录，自动计算金额和仓位。
 version: 1.0.0
 model: opus
-allowed-tools: Read(./Desktop/Claude code/投资策略/*) Write(./Desktop/Claude code/投资策略/交易记录.md)
+allowed-tools: Bash(python3 __SCRIPTS_PATH__/quote.py *) Read(./Desktop/Claude code/投资策略/*) Write(./Desktop/Claude code/投资策略/交易记录.md)
 ---
 
 # Buy — 买入记录

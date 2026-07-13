@@ -3,7 +3,7 @@ name: inventment
 description: 投资决策分析。触发词：/inventment 600031。自动拉取行情/财务/K线/技术面数据，填入五层分析模板，对照规则清单，输出买入/卖出/持有/观望建议。
 version: 1.0.0
 model: opus
-allowed-tools: Bash(python3 /opt/homebrew/lib/node_modules/stock-analyzer-skill/scripts/*) Read(./Desktop/Claude code/投资策略/*) Write(./Desktop/Claude code/投资策略/*)
+allowed-tools: Bash(python3 __SCRIPTS_PATH__/*) Read(./Desktop/Claude code/投资策略/*) Write(./Desktop/Claude code/投资策略/*)
 ---
 
 # My Investment — 投资决策自动填报
@@ -42,16 +42,16 @@ allowed-tools: Bash(python3 /opt/homebrew/lib/node_modules/stock-analyzer-skill/
 一次性并行执行以下 4 个命令：
 
 ```bash
-python3 /opt/homebrew/lib/node_modules/stock-analyzer-skill/scripts/quote.py <code> -j
-python3 /opt/homebrew/lib/node_modules/stock-analyzer-skill/scripts/finance.py <code> -j
-python3 /opt/homebrew/lib/node_modules/stock-analyzer-skill/scripts/kline.py <code> -j
-python3 /opt/homebrew/lib/node_modules/stock-analyzer-skill/scripts/technical.py <code> --quick
+python3 __SCRIPTS_PATH__/quote.py <code> -j
+python3 __SCRIPTS_PATH__/finance.py <code> -j
+python3 __SCRIPTS_PATH__/kline.py <code> -j
+python3 __SCRIPTS_PATH__/technical.py <code> --quick
 ```
 
 同时获取大盘：
 
 ```bash
-python3 /opt/homebrew/lib/node_modules/stock-analyzer-skill/scripts/quote.py sh000001 -j
+python3 __SCRIPTS_PATH__/quote.py sh000001 -j
 ```
 
 代码前缀规则：上海 `sh`，深圳 `sz`。6 开头 = 上海，0/3 开头 = 深圳。

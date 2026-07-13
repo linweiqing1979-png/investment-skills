@@ -1,0 +1,10 @@
+{
+  "name": "investment-skills",
+  "version": "1.0.0",
+  "description": "A股投资决策+交易记录+复盘系统 — Claude Code 斜杠命令",
+  "scripts": {
+    "install": "bash install.sh"
+  },
+  "keywords": ["claude-code", "skills", "investment", "a-stock"],
+  "license": "MIT"
+}
